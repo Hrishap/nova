@@ -104,7 +104,7 @@ nova/
 
 ### Prerequisites
 - Node.js (v18 or higher)
-- pnpm package manager
+- npm package manager
 - Git
 
 ### Setup Instructions
